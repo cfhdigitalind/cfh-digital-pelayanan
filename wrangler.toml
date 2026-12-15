@@ -10,7 +10,7 @@ run_worker_first = ["/api/*"]
 [[d1_databases]]
 binding = "DB"
 database_name = "cfh-digital-pelayanan-db"
-database_id = "PASTE_DATABASE_ID_HERE"
+database_id = "11e0f2c6-ece9-48a7-8348-e9494c9c82fa"
 
 [vars]
 APP_NAME = "CFH DIGITAL IND"
